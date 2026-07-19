@@ -39,7 +39,7 @@ for index, row in new_df.iterrows():
     draw = ImageDraw.Draw(img_template)
     
     # Tọa độ (x, y) để chèn chữ (Bạn cần mở template bằng Paint hoặc QGIS/công cụ xem ảnh để đo tọa độ pixel chính xác)
-    x_title, y_title = 403, 748 
+    x_title, y_title = 403, 755 
 
     x_ticket, y_ticket = 566, 1240 
     
@@ -48,7 +48,7 @@ for index, row in new_df.iterrows():
     text_to_insert_ticket = str(ticket_number)
     
     # Vẽ chữ lên ảnh (có thể đổi mã màu fill hex nếu cần)
-    draw.text((x_title, y_title), text_to_insert_title, font=font_title, fill="#3f1658")
+    draw.text((x_title, y_title), text_to_insert_title, font=font_title, fill="#3f1658", align="center")
     draw.text((x_ticket, y_ticket), text_to_insert_ticket, font=font_ticket, fill="#3f1658")
     
 
